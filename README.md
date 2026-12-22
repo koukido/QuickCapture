@@ -8,7 +8,7 @@ QuickCapture は Windows 用のスクリーンショット・範囲録画ツー�
 
 ## Download
 
-Download the installer from [Releases](https://github.com/koukido/QuickCapture/releases). Version 1.7.0 supports Chinese, Japanese and English, including installation and update prompts. First launch follows the Windows UI language or the installation choice. Change it later in Settings.
+Download the installer from [Releases](https://github.com/koukido/QuickCapture/releases). Version 1.8.0 adds editable annotations and multiline text formatting. Chinese, Japanese and English are supported, including installation and update prompts. First launch follows the Windows UI language or the installation choice. Change it later in Settings.
 
 Installers are public. Application source is maintained separately in a private repository. This is not a claim that the whole application is open source; third-party components keep their own licenses.
 

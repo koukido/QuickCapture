@@ -1,4 +1,4 @@
-# QuickCapture 1.7.0
+# QuickCapture 1.8.0
 
 The app runs in the Windows notification area. Right-click for capture modes, Settings or Exit. Closing Settings does not exit the tray app.
 
@@ -10,6 +10,10 @@ The app runs in the Windows notification area. Right-click for capture modes, Se
 | Ctrl+Alt+D | Read QR codes; copy one result or choose among several |
 
 Ordinary captures are not saved automatically unless enabled. Quick capture always also saves in Windows Downloads. QR decoding is local, does not save scan images and never opens decoded links automatically. Hover and click to select a window, or drag for a custom region; this works in screenshot, recording and scrolling modes.
+
+The region tool only adjusts the capture area. Edit annotations selects existing arrows, shapes, text, pen strokes and mosaic areas. Drag to move; use handles to resize or adjust arrow endpoints. Click shape outlines, pen strokes or the interior of text/mosaic areas. Drawing tools always draw new annotations instead of dragging the capture or old objects. Delete removes a selected mark; arrow keys move it, or use Shift for 10-pixel steps. Undo and redo include moving, resizing, styling and deleting.
+
+Text supports multiple lines, font, size, bold, italic, underline and alignment. Formatting applies to the entire text object, not mixed character ranges. The editor uses a light background and dark text; neither the editor background nor its handles appear in exported images. Enter inserts a line break; Ctrl+Enter applies text; Esc cancels this text edit. Double-click selected text to edit it again. Side handles change wrapping width; vertical/corner handles also change font size. Text that cannot fit blocks confirmation rather than being silently truncated. Annotations remain editable before capture confirmation; exported PNGs do not contain editable layers.
 
 For scrolling, select content inside one window, excluding fixed sidebars where possible. Scroll down manually or enable auto-scroll. Version 1.7.0 accepts aligned continuous frames rather than waiting for two identical frames. Temporary occlusion and failed alignment keep valid content. If overlap is lost, scroll up a little. Missing content is not guessed. Some apps ignore background wheel messages and require manual scrolling.
 
