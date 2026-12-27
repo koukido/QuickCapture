@@ -1,4 +1,4 @@
-# QuickCapture 1.8.0
+# QuickCapture 1.8.1
 
 The app runs in the Windows notification area. Right-click for capture modes, Settings or Exit. Closing Settings does not exit the tray app.
 
@@ -10,6 +10,8 @@ The app runs in the Windows notification area. Right-click for capture modes, Se
 | Ctrl+Alt+D | Read QR codes; copy one result or choose among several |
 
 Ordinary captures are not saved automatically unless enabled. Quick capture always also saves in Windows Downloads. QR decoding is local, does not save scan images and never opens decoded links automatically. Hover and click to select a window, or drag for a custom region; this works in screenshot, recording and scrolling modes.
+
+Image filenames start with `QuickCapture-Image-` (with Quick/Long variants), videos with `QuickCapture-Video-`, and GIFs with `QuickCapture-Animation-`. Timestamps and independent identifiers distinguish captures even when a receiving app ignores cache folders or extensions. Existing media and recording caches are not renamed or deleted. Manual Save As still accepts a name of your choice.
 
 The region tool only adjusts the capture area. Edit annotations selects existing arrows, shapes, text, pen strokes and mosaic areas. Drag to move; use handles to resize or adjust arrow endpoints. Click shape outlines, pen strokes or the interior of text/mosaic areas. Drawing tools always draw new annotations instead of dragging the capture or old objects. Delete removes a selected mark; arrow keys move it, or use Shift for 10-pixel steps. Undo and redo include moving, resizing, styling and deleting.
 
